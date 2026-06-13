@@ -1,0 +1,8 @@
+chroma/
+.chroma/
+__pycache__/
+*.pyc
+.env
+*.sqlite3-wal
+*.sqlite3-shm
+.DS_Store
